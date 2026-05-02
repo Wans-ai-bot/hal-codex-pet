@@ -1,0 +1,15 @@
+.DS_Store
+*.log
+*.tmp
+*.bak
+node_modules/
+.env
+.env.*
+
+# Codex local/private state
+.codex/
+generated_images/
+tmp/
+qa/
+*.jsonl
+
