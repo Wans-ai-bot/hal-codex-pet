@@ -1,31 +1,41 @@
 # HAL Codex Pet
 
-A compact pixel-style HAL 9000-inspired custom pet for the Codex desktop app.
+A compact pixel-art HAL 9000 eye companion for the Codex desktop app.
 
 ![HAL Codex Pet preview](hal-preview.gif)
 
-This repository contains a ready-to-use Codex pet package:
+## One-command Install
+
+Paste this into Terminal:
+
+```bash
+mkdir -p ~/.codex/pets && rm -rf ~/.codex/pets/hal && git clone https://github.com/Wans-ai-bot/hal-codex-pet.git ~/.codex/pets/hal
+```
+
+Then open Codex and select `HAL`:
+
+`Settings` -> `Appearance` -> `Pets` -> `Refresh` -> `HAL`
+
+## What This Is
+
+This repository is a ready-to-use Codex custom pet package. It contains:
 
 - `pet.json`
 - `spritesheet.webp`
 - `hal-preview.gif`
 
-## Install
+## Manual Install
 
-Copy this folder into your Codex pets directory:
+Download this repository, then copy the folder into your Codex pets directory:
 
 ```bash
 mkdir -p ~/.codex/pets
 cp -R hal-codex-pet ~/.codex/pets/hal
 ```
 
-Then open Codex:
+Then open Codex and select `HAL`:
 
-1. Go to `Settings`.
-2. Open `Appearance`.
-3. Expand `Pets`.
-4. Click `Refresh`.
-5. Select `HAL` under custom pets.
+`Settings` -> `Appearance` -> `Pets` -> `Refresh` -> `HAL`
 
 ## Package Format
 
